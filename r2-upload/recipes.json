@@ -1,0 +1,250 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Spaghetti Carbonara",
+    "description": "Silky Roman pasta with eggs, pecorino, guanciale and black pepper. No cream needed.",
+    "category": "Main",
+    "difficulty": "Medium",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 2,
+    "ingredients": [
+      "200 g spaghetti",
+      "100 g guanciale or pancetta",
+      "2 eggs + 1 yolk",
+      "50 g pecorino romano, grated",
+      "Freshly ground black pepper",
+      "Salt"
+    ],
+    "steps": [
+      "Boil the spaghetti in well-salted water until al dente.",
+      "Fry the guanciale in a dry pan until crisp; turn off the heat.",
+      "Whisk eggs, yolk, pecorino and plenty of pepper in a bowl.",
+      "Toss the drained pasta with the guanciale, then off the heat stir in the egg mix with a splash of pasta water until creamy.",
+      "Serve immediately with extra pecorino and pepper."
+    ],
+    "image": "images/1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Fluffy Buttermilk Pancakes",
+    "description": "Tall, tender pancakes with golden edges. A weekend breakfast staple.",
+    "category": "Breakfast",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 15,
+    "servings": 4,
+    "ingredients": [
+      "250 g flour",
+      "2 tbsp sugar",
+      "2 tsp baking powder",
+      "½ tsp baking soda",
+      "Pinch of salt",
+      "300 ml buttermilk",
+      "2 eggs",
+      "40 g melted butter"
+    ],
+    "steps": [
+      "Whisk the dry ingredients in a large bowl.",
+      "In another bowl whisk buttermilk, eggs and melted butter.",
+      "Fold wet into dry until just combined. Lumps are fine.",
+      "Cook ladlefuls on a buttered pan over medium heat until bubbles form, then flip.",
+      "Serve warm with maple syrup and berries."
+    ],
+    "image": "images/2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Shakshuka",
+    "description": "Eggs gently poached in a spiced tomato and pepper sauce. Bring bread for dipping.",
+    "category": "Breakfast",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 20,
+    "servings": 3,
+    "ingredients": [
+      "2 tbsp olive oil",
+      "1 onion, sliced",
+      "1 red pepper, sliced",
+      "2 garlic cloves",
+      "1 tsp cumin",
+      "1 tsp paprika",
+      "400 g canned tomatoes",
+      "5 eggs",
+      "Fresh parsley, feta to serve"
+    ],
+    "steps": [
+      "Soften onion and pepper in olive oil for 6–8 minutes.",
+      "Add garlic and spices, cook for 1 minute.",
+      "Pour in tomatoes and simmer for 10 minutes until thickened. Season.",
+      "Make wells in the sauce, crack in the eggs, cover and cook until whites set.",
+      "Top with parsley and crumbled feta."
+    ],
+    "image": "images/3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Chicken Tikka Masala",
+    "description": "Charred, yogurt-marinated chicken in a rich, creamy tomato curry sauce.",
+    "category": "Main",
+    "difficulty": "Hard",
+    "prepTime": 30,
+    "cookTime": 40,
+    "servings": 4,
+    "ingredients": [
+      "600 g chicken thighs",
+      "150 g yogurt",
+      "2 tbsp garam masala",
+      "1 onion, diced",
+      "3 garlic cloves",
+      "1 tbsp grated ginger",
+      "400 g tomato passata",
+      "150 ml cream",
+      "Fresh coriander"
+    ],
+    "steps": [
+      "Marinate chicken in yogurt, half the garam masala and salt for at least 30 minutes.",
+      "Grill or pan-sear the chicken until charred; set aside.",
+      "Cook onion, garlic and ginger until golden, add remaining spices.",
+      "Add passata and simmer 15 minutes, then stir in cream.",
+      "Add chicken, simmer 10 minutes and finish with coriander."
+    ],
+    "image": "images/4.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Margherita Pizza",
+    "description": "Thin, blistered crust with San Marzano tomato, fresh mozzarella and basil.",
+    "category": "Main",
+    "difficulty": "Medium",
+    "prepTime": 90,
+    "cookTime": 10,
+    "servings": 2,
+    "ingredients": [
+      "250 g pizza flour",
+      "160 ml warm water",
+      "3 g dried yeast",
+      "5 g salt",
+      "100 g crushed tomatoes",
+      "125 g mozzarella",
+      "Fresh basil",
+      "Olive oil"
+    ],
+    "steps": [
+      "Mix flour, water, yeast and salt; knead 10 minutes until smooth.",
+      "Let the dough rise covered for at least 1 hour.",
+      "Preheat the oven to its maximum with a tray inside.",
+      "Stretch the dough, spread tomatoes, add torn mozzarella.",
+      "Bake 8–10 minutes, then finish with basil and olive oil."
+    ],
+    "image": "images/5.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Greek Village Salad",
+    "description": "Juicy tomatoes, cucumber, olives and a slab of feta. Summer on a plate.",
+    "category": "Salad",
+    "difficulty": "Easy",
+    "prepTime": 15,
+    "cookTime": 0,
+    "servings": 2,
+    "ingredients": [
+      "3 ripe tomatoes",
+      "1 cucumber",
+      "½ red onion",
+      "1 green pepper",
+      "Handful of Kalamata olives",
+      "200 g feta",
+      "Dried oregano",
+      "Extra virgin olive oil"
+    ],
+    "steps": [
+      "Cut tomatoes and cucumber into chunks, slice onion and pepper thinly.",
+      "Combine in a bowl with the olives and season with salt.",
+      "Place the feta on top as one block.",
+      "Sprinkle with oregano and drizzle generously with olive oil."
+    ],
+    "image": "images/6.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Tomato Basil Soup",
+    "description": "Roasted tomato soup, velvety and bright. Perfect with a grilled cheese.",
+    "category": "Soup",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 30,
+    "servings": 4,
+    "ingredients": [
+      "1 kg tomatoes, halved",
+      "1 onion",
+      "4 garlic cloves",
+      "3 tbsp olive oil",
+      "500 ml vegetable stock",
+      "Large handful of basil",
+      "Splash of cream (optional)"
+    ],
+    "steps": [
+      "Roast tomatoes, onion and garlic with olive oil at 200 °C for 25 minutes.",
+      "Transfer to a pot with the stock and simmer 5 minutes.",
+      "Add basil and blend until smooth.",
+      "Season, stir in cream if using, and serve hot."
+    ],
+    "image": "images/7.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Chocolate Lava Cake",
+    "description": "Individual chocolate cakes with a molten, gooey centre. Ready in under 30 minutes.",
+    "category": "Dessert",
+    "difficulty": "Medium",
+    "prepTime": 15,
+    "cookTime": 12,
+    "servings": 4,
+    "ingredients": [
+      "120 g dark chocolate",
+      "100 g butter",
+      "2 eggs + 2 yolks",
+      "60 g sugar",
+      "30 g flour",
+      "Cocoa powder for dusting"
+    ],
+    "steps": [
+      "Butter four ramekins and dust with cocoa. Preheat oven to 220 °C.",
+      "Melt chocolate and butter together; let cool slightly.",
+      "Whisk eggs, yolks and sugar until pale, fold in the chocolate, then the flour.",
+      "Divide between ramekins and bake 10–12 minutes until edges set but centre wobbles.",
+      "Rest 1 minute, turn out onto plates and serve immediately."
+    ],
+    "image": "images/8.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Mercimek Çorbası",
+    "description": "Silky Turkish red lentil soup with cumin, finished with a squeeze of lemon.",
+    "category": "Soup",
+    "difficulty": "Easy",
+    "prepTime": 10,
+    "cookTime": 30,
+    "servings": 4,
+    "ingredients": [
+      "250 g red lentils",
+      "1 onion, diced",
+      "1 carrot, grated",
+      "2 garlic cloves",
+      "1 tbsp tomato paste",
+      "1 tsp cumin",
+      "1 l vegetable stock",
+      "2 tbsp butter",
+      "Lemon wedges to serve"
+    ],
+    "steps": [
+      "Melt the butter and soften the onion and carrot for 5 minutes.",
+      "Stir in garlic, tomato paste and cumin for 1 minute.",
+      "Add rinsed lentils and stock; simmer 25 minutes until soft.",
+      "Blend until smooth and season with salt.",
+      "Serve with lemon wedges and a drizzle of melted butter."
+    ],
+    "image": "images/9.jpg"
+  }
+]
