@@ -32,13 +32,13 @@ export default function AuthForm({ mode, action, next }: Props) {
             {isRegister && (
                 <div>
                     <label htmlFor="displayName" className="mb-1 block text-sm font-medium">Display name</label>
-                    <input id="displayName" name="displayName" maxLength={40} placeholder="e.g. Paragon" className={input} />
+                    <input id="displayName" name="displayName" maxLength={40} placeholder="e.g. John Doe" defaultValue={state?.displayName} className={input} />
                 </div>
             )}
 
             <div>
                 <label htmlFor="email" className="mb-1 block text-sm font-medium">Email</label>
-                <input id="email" name="email" type="email" required autoComplete="email" className={input} />
+                <input id="email" name="email" type="email" required autoComplete="email"  defaultValue={state?.email} className={input} />
             </div>
 
             <div>
@@ -52,7 +52,11 @@ export default function AuthForm({ mode, action, next }: Props) {
                     autoComplete={isRegister ? "new-password" : "current-password"}
                     className={input}
                 />
-                {isRegister && <p className="mt-1 text-xs text-muted">At least 8 characters, with letters and numbers.</p>}
+                {isRegister && (
+                    <p className="mt-1 text-xs text-muted">
+                        At least 8 characters, with upper- and lowercase letters, a number and a symbol.
+                    </p>
+                )}
             </div>
             <Turnstile
                 ref={turnstileRef}
