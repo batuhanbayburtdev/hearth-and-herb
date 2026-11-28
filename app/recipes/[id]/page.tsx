@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getRecipe, getRecipes } from "@/app/lib/r2";
+import { getRecipe, getRecipes } from "@/app/lib/recipes";
 import { SITE_NAME } from "@/app/data/site";
 import DifficultyBadge from "@/app/components/DifficultyBadge";
 import IngredientChecklist from "@/app/components/IngredientChecklist";

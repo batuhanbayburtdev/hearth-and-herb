@@ -8,8 +8,8 @@ export default function RecipeGrid({ recipes }: { recipes: Recipe[] }) {
 
     return (
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {recipes.map((r) => (
-                <RecipeCard key={r.id} recipe={r} />
+            {recipes.map((r, i) => (
+                <RecipeCard key={r.id} recipe={r} eager={i < 3} />
             ))}
         </div>
     );

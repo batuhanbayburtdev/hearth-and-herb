@@ -1,7 +1,7 @@
 import CategoryFilter from "../components/CategoryFilter";
 import RecipeBrowser from "../components/RecipeBrowser";
 import { categories } from "../data/recipes";
-import { getRecipes } from "../lib/r2";
+import { getRecipes } from "../lib/recipes";
 
 type Props = {
     searchParams: Promise<{ category?: string }>;

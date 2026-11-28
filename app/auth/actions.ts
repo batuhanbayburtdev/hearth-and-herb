@@ -18,7 +18,8 @@ export async function signUp(_: AuthState, formData: FormData): Promise<AuthStat
     const displayName = String(formData.get("displayName") ?? "").trim();
 
     if (!email || !password) return { error: "Email and password are required." };
-    if (password.length < 6) return { error: "Password must be at least 6 characters." };
+    if (password.length < 8 || !/[A-Za-z]/.test(password) || !/\d/.test(password))
+        return { error: "Password must be at least 8 characters and contain letters and numbers." };
     if (displayName.length > 40) return { error: "Display name can be at most 40 characters." };
 
     const supabase = await createClient();

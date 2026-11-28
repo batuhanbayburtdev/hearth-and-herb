@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { createClient } from "../lib/supabase/server";
-import { getRecipe } from "../lib/r2";
+import { getRecipe } from "../lib/recipes";
 import { MAX_COMMENT_LENGTH } from "../lib/comments";
 
 export type CommentState = { error?: string; ok?: boolean } | undefined;
@@ -21,7 +21,10 @@ export async function addComment(_: CommentState, formData: FormData): Promise<C
 
     // user_id is deliberately NOT sent: the database fills it in from the session (auth.uid())
     const { error } = await supabase.from("comments").insert({ recipe_id: recipeId, body });
-    if (error) return { error: "Could not save your comment. Please try again." };
+    if (error) {
+        if (error.message.startsWith("Too many comments")) return { error: error.message };
+        return { error: "Could not save your comment. Please try again." };
+    }
 
     revalidatePath(`/recipes/${recipeId}`);
     return { ok: true };

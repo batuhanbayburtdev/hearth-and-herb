@@ -3,7 +3,7 @@ import Link from "next/link";
 import RecipeGrid from "./components/RecipeGrid";
 import { ClockIcon } from "./components/Icons";
 import { categories } from "./data/recipes";
-import { getRecipes } from "./lib/r2";
+import { getRecipes } from "./lib/recipes";
 
 export default async function Home() {
   const recipes = await getRecipes();

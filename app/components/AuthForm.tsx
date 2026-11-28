@@ -41,11 +41,11 @@ export default function AuthForm({ mode, action, next }: Props) {
                     name="password"
                     type="password"
                     required
-                    minLength={6}
+                    minLength={8}
                     autoComplete={isRegister ? "new-password" : "current-password"}
                     className={input}
                 />
-                {isRegister && <p className="mt-1 text-xs text-muted">At least 6 characters.</p>}
+                {isRegister && <p className="mt-1 text-xs text-muted">At least 8 characters, with letters and numbers.</p>}
             </div>
 
             {state?.error && (

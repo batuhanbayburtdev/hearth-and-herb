@@ -4,7 +4,7 @@ import { Recipe } from "../data/recipes";
 import DifficultyBadge from "./DifficultyBadge";
 import { ClockIcon, UsersIcon } from "./Icons";
 
-export default function RecipeCard({ recipe }: { recipe: Recipe }) {
+export default function RecipeCard({ recipe, eager = false }: { recipe: Recipe; eager?: boolean }) {
     const total = recipe.prepTime + recipe.cookTime;
 
     return (
@@ -15,6 +15,7 @@ export default function RecipeCard({ recipe }: { recipe: Recipe }) {
                         src={recipe.image}
                         alt={recipe.title}
                         fill
+                        loading={eager ? "eager" : "lazy"}
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
