@@ -16,7 +16,8 @@ export async function signUp(_: AuthState, formData: FormData): Promise<AuthStat
     const email = String(formData.get("email") ?? "").trim();
     const password = String(formData.get("password") ?? "");
     const displayName = String(formData.get("displayName") ?? "").trim();
-
+    const captchaToken = String(formData.get("cf-turnstile-response") ?? "");
+    if (!captchaToken) return { error: "Please complete the security check." };
     if (!email || !password) return { error: "Email and password are required." };
     if (password.length < 8 || !/[A-Za-z]/.test(password) || !/\d/.test(password))
         return { error: "Password must be at least 8 characters and contain letters and numbers." };
@@ -26,7 +27,7 @@ export async function signUp(_: AuthState, formData: FormData): Promise<AuthStat
     const { data, error } = await supabase.auth.signUp({
         email,
         password,
-        options: { data: { display_name: displayName } },
+        options: { data: { display_name: displayName }, captchaToken },
     });
 
     if (error) return { error: error.message };
@@ -40,10 +41,15 @@ export async function signIn(_: AuthState, formData: FormData): Promise<AuthStat
     const email = String(formData.get("email") ?? "").trim();
     const password = String(formData.get("password") ?? "");
     if (!email || !password) return { error: "Email and password are required." };
+    const captchaToken = String(formData.get("cf-turnstile-response") ?? "");
+    if (!captchaToken) return { error: "Please complete the security check." };
 
     const supabase = await createClient();
-    const { error } = await supabase.auth.signInWithPassword({ email, password });
-    if (error) return { error: "Invalid email or password." };
+    const { error } = await supabase.auth.signInWithPassword({ email, password, options: { captchaToken } });
+    if (error) {
+        if (error.message.toLowerCase().includes("captcha")) return { error: "Security check failed. Please try again." };
+        return { error: "Invalid email or password." };
+    }
 
     revalidatePath("/", "layout");
     redirect(safeNext(formData.get("next")));

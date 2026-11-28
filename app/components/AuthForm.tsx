@@ -1,7 +1,8 @@
 "use client";
 
+import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import Link from "next/link";
-import { useActionState } from "react";
+import { useActionState, useEffect, useRef } from "react";
 import type { AuthState } from "../auth/actions";
 
 type Props = {
@@ -15,6 +16,12 @@ const input =
 
 export default function AuthForm({ mode, action, next }: Props) {
     const [state, formAction, pending] = useActionState(action, undefined);
+    const turnstileRef = useRef<TurnstileInstance>(null);
+
+// A CAPTCHA token works only once: get a fresh one after a failed attempt
+    useEffect(() => {
+        if (state?.error) turnstileRef.current?.reset();
+    }, [state]);
     const isRegister = mode === "register";
     const nextQuery = next ? `?next=${encodeURIComponent(next)}` : "";
 
@@ -47,7 +54,11 @@ export default function AuthForm({ mode, action, next }: Props) {
                 />
                 {isRegister && <p className="mt-1 text-xs text-muted">At least 8 characters, with letters and numbers.</p>}
             </div>
-
+            <Turnstile
+                ref={turnstileRef}
+                siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY!}
+                options={{ theme: "light", size: "flexible" }}
+            />
             {state?.error && (
                 <p role="alert" data-testid="auth-error" className="rounded-xl bg-terracotta/10 px-4 py-3 text-sm text-terracotta-dark">
                     {state.error}
